@@ -1,0 +1,19 @@
+{
+  "name": "Fix Karachi - Civic Issue Platform",
+  "short_name": "Fix Karachi",
+  "description": "Report, verify, and resolve urban civic issues in Karachi",
+  "start_url": "/public",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "en-PK"
+}
